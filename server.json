@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ticklayer/devlytica",
+  "title": "Devlytica — Indie Hacker AI & SaaS Directory, Launch DB & LLM Pricing",
+  "description": "12 read-only tools for indie SaaS launches, 50 launch directories, 24 LLM API prices, 22 AI crawlers & recipes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.devlytica.com",
+  "repository": {
+    "url": "https://github.com/ticklayer/devlytica",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.devlytica.com/mcp"
+    }
+  ]
+}

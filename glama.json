@@ -1,0 +1,11 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "name": "Devlytica",
+  "description": "Zero-auth Remote MCP server for Devlytica.com — indie hacker AI & SaaS directory, 50-venue launch directory database, 24 LLM API pricing & workload COGS models, 22 AI crawler specs, payment processor/MoR math, and 12x8 framework AI/SEO implementation recipes.",
+  "websiteUrl": "https://www.devlytica.com",
+  "endpoint": "https://www.devlytica.com/mcp",
+  "transport": "streamable-http",
+  "maintainers": [
+    "ticklayer"
+  ]
+}
