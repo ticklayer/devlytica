@@ -4,6 +4,8 @@
 [![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-059669)](https://www.devlytica.com/mcp)
 [![llms.txt](https://img.shields.io/badge/llms.txt-Full%20Parity-2563eb)](https://www.devlytica.com/llms.txt)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ticklayer-devlytica-7886822b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ticklayer-devlytica-7886822b)
+
 Zero-auth Remote MCP server, Glama metadata, and Agent Skill for **[Devlytica.com](https://www.devlytica.com)** — the 100% paid-only, zero-JS AI & SaaS directory for indie hackers with complete `SoftwareApplication` + Founder Schema.org JSON-LD `@graph`, byte-parity `.md` mirrors across 609 canonical pages, open JSON/CSV datasets, and stateless edge discovery.
 
 ## Quick Connect (Streamable HTTP Remote MCP)
